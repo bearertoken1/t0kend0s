@@ -1,5 +1,5 @@
 # t0kend0s
-# t0kend0s
+
 A powerful, Windows-compatible DoS/rate-limit panel for network stress testing, bug bounty research, and educational use. Features a modern UI, proxy support, health monitoring, and built-in launchers for popular Windows network tools.
 
 Features
